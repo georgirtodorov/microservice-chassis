@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - deployment.yaml
+  - service.yaml
+  - configmap.yaml
+  - service-account.yaml
+  - network-policy.yaml
+
+commonLabels:
+  app.kubernetes.io/name: microservice-chassis
+  app.kubernetes.io/part-of: microservice-chassis
